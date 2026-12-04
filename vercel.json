@@ -4,14 +4,44 @@
   },
   "redirects": [
     {
-      "source": "/:loc(pergamino|neuquen|pergamino1|pergamino2|neuquen1|neuquen2)",
+      "source": "/:loc(pergamino|neuquen)",
       "destination": "/:loc/",
       "permanent": false
+    },
+    {
+      "source": "/:v(pergamino1|pergamino2)",
+      "destination": "/pergamino/",
+      "permanent": true
+    },
+    {
+      "source": "/:v(pergamino1|pergamino2)/",
+      "destination": "/pergamino/",
+      "permanent": true
+    },
+    {
+      "source": "/:v(pergamino1|pergamino2)/index.html",
+      "destination": "/pergamino/",
+      "permanent": true
+    },
+    {
+      "source": "/:v(neuquen1|neuquen2)",
+      "destination": "/neuquen/",
+      "permanent": true
+    },
+    {
+      "source": "/:v(neuquen1|neuquen2)/",
+      "destination": "/neuquen/",
+      "permanent": true
+    },
+    {
+      "source": "/:v(neuquen1|neuquen2)/index.html",
+      "destination": "/neuquen/",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
-      "source": "/:loc(pergamino|neuquen|pergamino1|pergamino2|neuquen1|neuquen2)/",
+      "source": "/:loc(pergamino|neuquen)/",
       "destination": "https://sotavento-locales.vercel.app/:loc/"
     },
     {
