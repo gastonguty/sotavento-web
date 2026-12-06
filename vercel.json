@@ -45,7 +45,7 @@
       "destination": "https://sotavento-locales.vercel.app/:loc/"
     },
     {
-      "source": "/:loc(pergamino|neuquen|pergamino1|pergamino2|neuquen1|neuquen2)/:path*",
+      "source": "/:loc(pergamino|neuquen)/:path*",
       "destination": "https://sotavento-locales.vercel.app/:loc/:path*"
     }
   ]
